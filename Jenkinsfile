@@ -19,7 +19,7 @@ stages{
             echo "Welcome to the Jenkins Pipeline"
             echo "Project Name: ${PROJECT_NAME}"
             echo "Build Number: ${BUILD_NUMBER}"
-            echo "Docker Image: ${DOCKER_IMAGE}"
+            echo " Java Version: ${JAVA_HOME}"
            
         }
     }
