@@ -20,7 +20,7 @@ stages{
             echo "Project Name: ${PROJECT_NAME}"
             echo "Build Number: ${BUILD_NUMBER}"
             echo "Docker Image: ${DOCKER_IMAGE}"
-            echo "Docker Tag: ${DOCKER_TAG}"
+           
         }
     }
 }
