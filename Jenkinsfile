@@ -8,7 +8,7 @@ pipeline {
         DOCKER_IMAGE = "sujit91137/todo-backend"
         DOCKER_TAG = "${BUILD_NUMBER}"
 
-        EC2_HOST = "13.203.230.54"
+        EC2_HOST = "3.110.84.14"
         EC2_USER = "ubuntu"
 
         DOCKER_CONTAINER = "todo-backend"
@@ -24,8 +24,7 @@ pipeline {
                 checkout scm
 
                 echo "Checkout successful"
-                echo "Testing from GitHub repository"
-                echo "solving push issue"
+                echo "Testing from GitHub"
             }
         }
 
