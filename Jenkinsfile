@@ -24,7 +24,7 @@ pipeline {
                 checkout scm
 
                 echo "Checkout successful"
-                echo "Testing from GitHub"
+                echo "Testing from GitHub repository"
             }
         }
 
