@@ -25,6 +25,7 @@ pipeline {
 
                 echo "Checkout successful"
                 echo "Testing from GitHub repository"
+                echo "solving push issue"
             }
         }
 
